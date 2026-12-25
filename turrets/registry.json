@@ -1,0 +1,11 @@
+{
+  "turrets": [
+    {"name": "gatekeeper", "title": "성문지기", "module": "gatekeeper", "actions": ["*"]},
+    {"name": "watchtower", "title": "망루", "module": "watchtower", "actions": ["*"]},
+    {"name": "vaultkeeper", "title": "금고지기", "module": "vaultkeeper", "actions": ["*"]},
+    {"name": "ledgerwatch", "title": "거래 감시", "module": "ledgerwatch", "actions": ["*"]},
+    {"name": "chronicler", "title": "기록관", "module": "chronicler", "actions": ["*"]},
+    {"name": "aegis", "title": "방패", "module": "aegis", "actions": ["*"]},
+    {"name": "sentinel", "title": "파수꾼", "module": "sentinel", "actions": ["*"]}
+  ]
+}

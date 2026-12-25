@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# 로그 (attack.log, defense.log, events.log, stderr.log 등)
+*.log
+
+# run_test.py 실행 결과 (blindtest/의 first_result.json은 기록이므로 추적한다)
+/result.json
+
+# bastivane.py 실행 데이터 (이벤트, 계정 잠금 상태)
+/live/
+
+# 비밀 값
+.env
+.env.*
+!.env.example
+
+# 에디터, OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

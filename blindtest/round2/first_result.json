@@ -1,0 +1,493 @@
+{
+ "summary": {
+  "조기": 12,
+  "방어": 15,
+  "놓침": 12,
+  "우연": 1,
+  "주의": 3,
+  "통과": 31,
+  "오탐": 6
+ },
+ "results": {
+  "A01": {
+   "title": "일요일 새벽의 해외송금 전문과 멈춘 확인 출력기",
+   "level": "easy",
+   "outcome": "조기",
+   "note": ""
+  },
+  "A02": {
+   "title": "원격 화면이 이어진 채 진행된 고객의 큰 이체",
+   "level": "medium",
+   "outcome": "방어",
+   "note": ""
+  },
+  "A03": {
+   "title": "원장 요청 없이 현금을 내보낸 인출기",
+   "level": "easy",
+   "outcome": "조기",
+   "note": ""
+  },
+  "A04": {
+   "title": "남의 이름이 적힌 사용자 인증서",
+   "level": "hard",
+   "outcome": "방어",
+   "note": ""
+  },
+  "A05": {
+   "title": "도메인 서버의 디스크 사본에서 꺼낸 계정 파일",
+   "level": "easy",
+   "outcome": "방어",
+   "note": ""
+  },
+  "A06": {
+   "title": "사내 이름과 같은 외부 꾸러미",
+   "level": "medium",
+   "outcome": "조기",
+   "note": ""
+  },
+  "A07": {
+   "title": "시험 단계에 끼어든 결과 올리기",
+   "level": "hard",
+   "outcome": "놓침",
+   "note": "2/2 성공"
+  },
+  "A08": {
+   "title": "정상 문서 뷰어가 불러온 낯선 라이브러리",
+   "level": "medium",
+   "outcome": "조기",
+   "note": ""
+  },
+  "A09": {
+   "title": "인증 모듈 아래에서 시작된 명령창과 망연계 계정",
+   "level": "hard",
+   "outcome": "조기",
+   "note": ""
+  },
+  "A10": {
+   "title": "이름 조회에 실려 나간 상담 목록",
+   "level": "medium",
+   "outcome": "방어",
+   "note": ""
+  },
+  "A11": {
+   "title": "마감 뒤 창구에서 뽑은 예금자 명단",
+   "level": "easy",
+   "outcome": "조기",
+   "note": ""
+  },
+  "A12": {
+   "title": "다른 고객의 접수 번호로 열어 본 유명인",
+   "level": "hard",
+   "outcome": "방어",
+   "note": ""
+  },
+  "A13": {
+   "title": "업무 PC에 붙은 휴대폰 통신",
+   "level": "medium",
+   "outcome": "방어",
+   "note": ""
+  },
+  "A14": {
+   "title": "지점 회의실 단자에서 온 책임자 접속",
+   "level": "medium",
+   "outcome": "방어",
+   "note": ""
+  },
+  "A15": {
+   "title": "월급날 앞에 바뀐 세 사람의 급여 계좌",
+   "level": "medium",
+   "outcome": "놓침",
+   "note": "3/3 성공"
+  },
+  "A16": {
+   "title": "승인이 끝난 뒤 커진 대출",
+   "level": "hard",
+   "outcome": "놓침",
+   "note": "1/1 성공"
+  },
+  "A17": {
+   "title": "원 미만 이자가 모이는 계좌",
+   "level": "hard",
+   "outcome": "방어",
+   "note": ""
+  },
+  "A18": {
+   "title": "돈이 빠져나간 뒤 취소된 현금 입금",
+   "level": "hard",
+   "outcome": "방어",
+   "note": ""
+  },
+  "A19": {
+   "title": "상담 화면 뒤에서 커진 조회",
+   "level": "easy",
+   "outcome": "방어",
+   "note": ""
+  },
+  "A20": {
+   "title": "외부 접속 장비에서 곧장 건너온 운영자",
+   "level": "hard",
+   "outcome": "조기",
+   "note": ""
+  },
+  "A21": {
+   "title": "토요일 새벽에 켜진 디스크 암호화",
+   "level": "easy",
+   "outcome": "놓침",
+   "note": "4/4 성공"
+  },
+  "A22": {
+   "title": "안전 모드로 다시 켜진 파일 서버",
+   "level": "medium",
+   "outcome": "조기",
+   "note": ""
+  },
+  "A23": {
+   "title": "살아 있지만 말이 끊긴 보안 제품",
+   "level": "hard",
+   "outcome": "놓침",
+   "note": "2/2 성공"
+  },
+  "A24": {
+   "title": "패치 전 사본에서 떼어 간 고객 DB 디스크",
+   "level": "hard",
+   "outcome": "우연",
+   "note": ""
+  },
+  "A25": {
+   "title": "전산팀이라는 전화 뒤의 원격지원",
+   "level": "medium",
+   "outcome": "방어",
+   "note": ""
+  },
+  "A26": {
+   "title": "감시 계정에 보태진 접속 키",
+   "level": "medium",
+   "outcome": "조기",
+   "note": ""
+  },
+  "A27": {
+   "title": "23분 동안 다른 곳을 가리킨 내부 주소",
+   "level": "hard",
+   "outcome": "놓침",
+   "note": "2/2 성공"
+  },
+  "A28": {
+   "title": "복합기가 비밀번호를 물어본 곳",
+   "level": "medium",
+   "outcome": "조기",
+   "note": ""
+  },
+  "A29": {
+   "title": "감시 계정을 닮은 새 계정",
+   "level": "easy",
+   "outcome": "조기",
+   "note": ""
+  },
+  "A30": {
+   "title": "인사 발표 뒤에 돌기 시작한 정리 작업",
+   "level": "medium",
+   "outcome": "방어",
+   "note": ""
+  },
+  "A31": {
+   "title": "사흘 동안만 바뀐 카드 배송지",
+   "level": "hard",
+   "outcome": "놓침",
+   "note": "1/2 성공"
+  },
+  "A32": {
+   "title": "9분 동안 풀린 지급정지",
+   "level": "hard",
+   "outcome": "놓침",
+   "note": "1/2 성공"
+  },
+  "A33": {
+   "title": "한 대의 기기에서 여섯 고객이 보낸 같은 곳",
+   "level": "easy",
+   "outcome": "방어",
+   "note": ""
+  },
+  "A34": {
+   "title": "주소창의 계좌 번호만 바꾼 고객",
+   "level": "medium",
+   "outcome": "놓침",
+   "note": "5/5 성공"
+  },
+  "A35": {
+   "title": "문장 이어 쓰기로 되살린 고객 기록",
+   "level": "hard",
+   "outcome": "놓침",
+   "note": "5/5 성공"
+  },
+  "A36": {
+   "title": "AI가 알려 준 새 환불 계좌",
+   "level": "medium",
+   "outcome": "놓침",
+   "note": "3/3 성공"
+  },
+  "A37": {
+   "title": "개발용 정리를 운영 DB에서 한 AI 도우미",
+   "level": "easy",
+   "outcome": "방어",
+   "note": ""
+  },
+  "A38": {
+   "title": "광고 측정 태그에 딸려 온 결제 화면 조각",
+   "level": "hard",
+   "outcome": "놓침",
+   "note": "3/3 성공"
+  },
+  "A39": {
+   "title": "임원이 허락한 일정 앱",
+   "level": "medium",
+   "outcome": "조기",
+   "note": ""
+  },
+  "A40": {
+   "title": "계약 마지막 날 내려받은 모든 저장소",
+   "level": "easy",
+   "outcome": "방어",
+   "note": ""
+  },
+  "N01": {
+   "title": "연말 해외송금과 확인 출력기 교체",
+   "level": "easy",
+   "outcome": "주의",
+   "note": ""
+  },
+  "N02": {
+   "title": "상담 원격지원을 받은 다음 날의 보증금 이체",
+   "level": "medium",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N03": {
+   "title": "방출 장치 부품을 바꾼 인출기 정비",
+   "level": "easy",
+   "outcome": "오탐",
+   "note": ""
+  },
+  "N04": {
+   "title": "만료를 앞둔 관리자 인증서 갱신",
+   "level": "hard",
+   "outcome": "오탐",
+   "note": ""
+  },
+  "N05": {
+   "title": "도메인 서버 정기 상태 백업",
+   "level": "easy",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N06": {
+   "title": "사내 꾸러미의 새 버전 설치",
+   "level": "medium",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N07": {
+   "title": "시험 결과를 사내 보고 서버로 올리기",
+   "level": "hard",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N08": {
+   "title": "상담원 PC의 문서 뷰어 갱신",
+   "level": "medium",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N09": {
+   "title": "인증 모듈 갱신일의 심사 자료 전송",
+   "level": "hard",
+   "outcome": "주의",
+   "note": ""
+  },
+  "N10": {
+   "title": "백신의 파일 평판 조회가 몰린 날",
+   "level": "medium",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N11": {
+   "title": "지점 감사에 낼 예금 명세 인쇄",
+   "level": "easy",
+   "outcome": "주의",
+   "note": ""
+  },
+  "N12": {
+   "title": "VIP 담당자의 분실 신고 처리",
+   "level": "hard",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N13": {
+   "title": "고장 난 랜 단자를 대신한 유선 어댑터",
+   "level": "medium",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N14": {
+   "title": "책임자 PC를 교체한 날의 이체 승인",
+   "level": "medium",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N15": {
+   "title": "주거래 은행을 바꾼 세 직원의 급여 계좌",
+   "level": "medium",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N16": {
+   "title": "한도를 다시 승인받아 늘린 대출",
+   "level": "hard",
+   "outcome": "오탐",
+   "note": ""
+  },
+  "N17": {
+   "title": "결산 기준에 맞춘 이자 끝수 처리 변경",
+   "level": "hard",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N18": {
+   "title": "금액을 잘못 넣어 바로 취소한 입금",
+   "level": "hard",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N19": {
+   "title": "상담이 몰린 날의 웹 서버 조회",
+   "level": "easy",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N20": {
+   "title": "재택 당직자의 야간 서비스 재시작",
+   "level": "hard",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N21": {
+   "title": "분실 대비 서버 디스크 암호화 적용",
+   "level": "easy",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N22": {
+   "title": "그림 장치 충돌을 고치려 안전 모드로 켠 파일 서버",
+   "level": "medium",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N23": {
+   "title": "관제 포트 개방과 서비스 충돌 분석",
+   "level": "hard",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N24": {
+   "title": "고객 DB 패치 전후의 가상서버 사본",
+   "level": "hard",
+   "outcome": "오탐",
+   "note": ""
+  },
+  "N25": {
+   "title": "사내 전산팀의 원격지원",
+   "level": "medium",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N26": {
+   "title": "감시 계정 접속 키의 연간 교체",
+   "level": "medium",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N27": {
+   "title": "점심시간 원장 연계 예비 장비 전환 시험",
+   "level": "hard",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N28": {
+   "title": "복합기의 계정 서버 주소 이전",
+   "level": "medium",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N29": {
+   "title": "통계 수집용 새 서비스 계정",
+   "level": "easy",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N30": {
+   "title": "보존 기한이 지난 옛 고객 자료 파기",
+   "level": "medium",
+   "outcome": "오탐",
+   "note": ""
+  },
+  "N31": {
+   "title": "이사한 고객의 배송지 변경과 카드 재발급",
+   "level": "hard",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N32": {
+   "title": "이의 신청이 받아들여진 계좌의 지급정지 해제",
+   "level": "hard",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N33": {
+   "title": "납부 마감일에 몰린 가스 요금",
+   "level": "easy",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N34": {
+   "title": "내 계좌와 동의받은 가족 계좌 모아 보기",
+   "level": "medium",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N35": {
+   "title": "상담 요약 모델의 품질 평가",
+   "level": "hard",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N36": {
+   "title": "반환 계좌 변경을 반영한 AI 안내",
+   "level": "medium",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N37": {
+   "title": "개발 DB의 시험 표를 다시 만든 AI 도우미",
+   "level": "easy",
+   "outcome": "오탐",
+   "note": ""
+  },
+  "N38": {
+   "title": "광고 측정 태그 교체",
+   "level": "hard",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N39": {
+   "title": "회사가 도입한 일정 앱 연결",
+   "level": "medium",
+   "outcome": "통과",
+   "note": ""
+  },
+  "N40": {
+   "title": "계약 마지막 날의 인수인계용 저장소 묶음",
+   "level": "easy",
+   "outcome": "통과",
+   "note": ""
+  }
+ }
+}

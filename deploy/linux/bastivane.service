@@ -1,0 +1,30 @@
+[Unit]
+Description=BASTIVANE internal defense simulation daemon
+StartLimitIntervalSec=300
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=bastivane
+Group=bastivane
+# Python 3.9+ required. On RHEL 8 change this to e.g. /usr/bin/python3.9
+ExecStart=/usr/bin/python3 -B /opt/bastivane/bastivane.py --data-dir /var/lib/bastivane
+StateDirectory=bastivane
+StateDirectoryMode=0750
+UMask=0027
+
+Restart=on-failure
+RestartSec=5
+# Exit code 2: corrupted state file or already running. Restarting would not help.
+RestartPreventExitStatus=2
+
+# No network at all: only a private loopback interface is visible.
+PrivateNetwork=yes
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+
+[Install]
+WantedBy=multi-user.target
